@@ -1,7 +1,7 @@
 body {
   margin: 0;
   height: 100vh;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -9,22 +9,21 @@ body {
   color: white;
 }
 
-/* Glass Card */
 .card {
   background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   padding: 40px;
   border-radius: 20px;
   text-align: center;
   width: 300px;
-  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
 }
 
 h1 {
   margin-bottom: 20px;
 }
 
-/* Input */
 .input-group {
   margin-bottom: 20px;
 }
@@ -37,7 +36,6 @@ input {
   text-align: center;
 }
 
-/* Circle Timer */
 .circle {
   width: 200px;
   height: 200px;
@@ -56,7 +54,6 @@ input {
   color: #ff8c6b;
 }
 
-/* Buttons */
 .buttons {
   margin-top: 20px;
 }
@@ -67,7 +64,7 @@ button {
   border-radius: 20px;
   border: none;
   cursor: pointer;
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   color: white;
 }
 
